@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Analyzer - Login</title>
+    <link rel="stylesheet" href="styles/login.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-card">
+            <h1>Student Performance Analyzer</h1>
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="student">Student Login</button>
+                <button class="tab-btn" data-tab="teacher">Teacher Login</button>
+            </div>
+            
+            <!-- Student Login -->
+            <div id="student-login" class="tab-content active">
+                <form id="student-login-form">
+                    <div class="form-group">
+                        <label for="student-code">Login Code</label>
+                        <input type="text" id="student-code" name="code" required placeholder="Enter code from teacher">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                </form>
+            </div>
+            
+            <!-- Teacher Login -->
+            <div id="teacher-login" class="tab-content">
+                <form id="teacher-login-form">
+                    <div class="form-group">
+                        <label for="teacher-email">Email</label>
+                        <input type="email" id="teacher-email" name="email" required placeholder="teacher@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="teacher-password">Password</label>
+                        <input type="password" id="teacher-password" name="password" required placeholder="Enter password">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                    <p class="register-link">Don't have an account? <a href="#" id="register-link">Register</a></p>
+                </form>
+            </div>
+            
+            <!-- Teacher Register -->
+            <div id="teacher-register" class="tab-content" style="display: none;">
+                <form id="teacher-register-form">
+                    <div class="form-group">
+                        <label for="reg-name">Name</label>
+                        <input type="text" id="reg-name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">Email</label>
+                        <input type="email" id="reg-email" name="email" required placeholder="teacher@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Password</label>
+                        <input type="password" id="reg-password" name="password" required placeholder="Create password">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Register</button>
+                    <p class="register-link">Already have an account? <a href="#" id="login-link">Login</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="scripts/login.js"></script>
+</body>
+</html>
+
+

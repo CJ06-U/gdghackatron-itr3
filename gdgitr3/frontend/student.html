@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student - Upload Answer Sheet</title>
+    <link rel="stylesheet" href="styles/student.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2>Student Portal</h2>
+            <button id="logout-btn" class="btn btn-secondary">Logout</button>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="upload-section">
+            <h2>Upload Answer Sheet</h2>
+            <p class="info-text">You have 1 hour to upload your answer sheet. Only PDF files are allowed.</p>
+            
+            <div id="time-remaining" class="time-display"></div>
+            
+            <form id="upload-form" class="upload-form">
+                <div class="form-group">
+                    <label for="exam-paper-select">Select Exam Paper</label>
+                    <select id="exam-paper-select" name="exam_paper_id" required>
+                        <option value="">Loading...</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="pdf-file">Upload PDF Answer Sheet</label>
+                    <div class="file-upload-area" id="file-upload-area">
+                        <input type="file" id="pdf-file" name="file" accept=".pdf" required>
+                        <label for="pdf-file" class="file-label">
+                            <span class="file-icon">📄</span>
+                            <span class="file-text">Click to select PDF or drag and drop</span>
+                        </label>
+                        <div id="file-name" class="file-name"></div>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" id="upload-btn">Upload Answer Sheet</button>
+            </form>
+            
+            <div id="upload-status" class="status-message"></div>
+        </div>
+    </div>
+    
+    <script src="scripts/student.js"></script>
+</body>
+</html>
+
+
